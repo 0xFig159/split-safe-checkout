@@ -1,0 +1,20 @@
+node_modules/
+dist/
+.vite/
+*.tsbuildinfo
+.env*.local
+
+# Demo videos and screenshots
+demo/
+
+# Local env
+.env
+app/.env
+# Build artifacts
+contracts/build/
+app/dist/
+dist/
+node_modules/
+app/node_modules/
+# Demo media
+demo/
